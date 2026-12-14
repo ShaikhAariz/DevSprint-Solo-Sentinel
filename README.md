@@ -4,12 +4,11 @@ Commands as tested on Linux-
 
 git clone https://github.com/ShaikhAariz/DevSprint-Solo-Sentinel
 
-npm install flag --force #IMPORTANT the flag --force should not be omitted
-
-npm start 
-
-
-
+```bash
+# IMPORTANT: The --force flag should not be omitted
+npm install flag --force
+npm start
+```
 
 # Getting Started with Create React App
 
